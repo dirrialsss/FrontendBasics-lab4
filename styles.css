@@ -1,10 +1,38 @@
-.munich-photo {
-    width: 550px;
-    height: 400px;
-}
-
 body {
     font-family: Arial, sans-serif;
     padding: 10px 25px;
     background-color: #dec9c9;
+}
+
+#hobby2, #hobby3 {
+    border: 1px dashed #5c0f0f;
+    border-radius: 3px;
+}
+
+#hobby2:hover, #hobby3:hover {
+    background-color: #b47e7e;
+}
+
+li {
+   padding: 5px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #b88080;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+button:hover {
+    background-color: #a56b6b;
 }
